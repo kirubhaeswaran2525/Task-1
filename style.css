@@ -396,3 +396,252 @@ footer{
         transform:translateY(-5px);
     }
 }
+.todo,
+.contact{
+
+padding:40px;
+
+text-align:center;
+
+}
+
+.todo input,
+.contact input,
+.contact textarea{
+
+width:300px;
+
+padding:10px;
+
+margin:10px;
+
+}
+
+.todo button,
+.contact button{
+
+padding:10px 20px;
+
+background:#0d6efd;
+
+color:white;
+
+border:none;
+
+cursor:pointer;
+
+}
+
+#taskList{
+
+list-style:none;
+
+margin-top:20px;
+
+}
+
+#taskList li{
+
+background:white;
+
+padding:10px;
+
+margin:10px auto;
+
+width:300px;
+
+display:flex;
+
+justify-content:space-between;
+
+}
+/* ===============================
+   TASK 2 STYLING
+===============================*/
+
+/* Contact Form */
+.contact form{
+    max-width:500px;
+    margin:30px auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact input,
+.contact textarea{
+    padding:12px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.contact input:focus,
+.contact textarea:focus{
+    border-color:#0d6efd;
+    box-shadow:0 0 10px rgba(13,110,253,.3);
+    outline:none;
+}
+
+.contact textarea{
+    height:130px;
+    resize:none;
+}
+
+.contact button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.contact button:hover{
+    background:#084298;
+    transform:scale(1.05);
+}
+
+.error{
+    color:red;
+    font-size:14px;
+    text-align:left;
+}
+
+/* ===============================
+   WISHLIST
+===============================*/
+
+.todo{
+    background:white;
+    margin:40px auto;
+    width:80%;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    text-align:center;
+}
+
+.todo h2{
+    margin-bottom:20px;
+    color:#0d6efd;
+}
+
+.todo input{
+    width:60%;
+    padding:12px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.todo input:focus{
+    border-color:#0d6efd;
+    outline:none;
+}
+
+.todo button{
+    padding:12px 20px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin-left:10px;
+    transition:.3s;
+}
+
+.todo button:hover{
+    background:#084298;
+    transform:scale(1.05);
+}
+
+#taskList{
+    list-style:none;
+    margin-top:25px;
+}
+
+#taskList li{
+    background:#f8f9fa;
+    margin:12px auto;
+    width:80%;
+    padding:12px 18px;
+    border-left:5px solid #0d6efd;
+    border-radius:8px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    animation:slideUp .5s;
+}
+
+#taskList li button{
+    background:#dc3545;
+    padding:8px 15px;
+    border:none;
+    border-radius:5px;
+    color:white;
+    cursor:pointer;
+}
+
+#taskList li button:hover{
+    background:#b02a37;
+}
+
+/* ===============================
+   SIMPLE ANIMATIONS
+===============================*/
+
+@keyframes slideUp{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.todo{
+    animation:fadeIn 1s;
+}
+
+.contact{
+    animation:fadeIn 1s;
+}
+
+/* ===============================
+   RESPONSIVE
+===============================*/
+
+@media(max-width:768px){
+
+    .todo{
+        width:95%;
+        padding:20px;
+    }
+
+    .todo input{
+        width:100%;
+        margin-bottom:10px;
+    }
+
+    .todo button{
+        width:100%;
+        margin-left:0;
+    }
+
+    #taskList li{
+        width:100%;
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .contact form{
+        width:100%;
+    }
+
+}
